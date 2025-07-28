@@ -1,0 +1,2 @@
+Welcome to the TOURISM wiki!
+THIS IS MY TOURISM WEBSITE PAGE
